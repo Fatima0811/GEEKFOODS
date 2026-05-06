@@ -1,0 +1,44 @@
+.quote-container {
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px; /* Cards ke darmiyan gap */
+  background-color: #fff; /* Body background white */
+}
+
+.quote-card {
+  background-color: #1f2937; /* Dark background as in image */
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.quote-card:hover {
+  transform: translateY(-5px);
+}
+
+.quote-text {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.quote-author {
+  color: #9ca3af; /* Greyish color for author */
+  font-size: 1rem;
+  display: block;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .quote-container {
+    padding: 40px 5%;
+  }
+  .quote-text {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,67 @@
+.hero-container {
+  height: 90vh;
+  background: url('../assets/pic.png') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  position: relative;
+}
+
+/* Background overlay to make text readable */
+.hero-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2); 
+}
+
+.hero-content {
+  position: relative;
+  max-width: 500px;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #000;
+  line-height: 1.2;
+}
+
+.hero-content .highlight {
+  color: #e11d48; /* Reddish color from the image */
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin: 20px 0;
+  color: #333;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 15px;
+}
+
+.search-btn {
+  background-color: #e11d48;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.know-more {
+  background-color: white;
+  color: #e11d48;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}

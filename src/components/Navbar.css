@@ -1,0 +1,58 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  background-color: #111827; /* Dark background as in image */
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li:hover, .nav-links li.active {
+  color: #3b82f6; /* Blue shade for active/hover */
+}
+
+.get-started {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.get-started:hover {
+  background-color: #1d4ed8;
+}
+.nav-links li a {
+  text-decoration: none;
+  color: inherit; /* Taake white color hi rahay */
+  font-weight: inherit;
+}
+
+.nav-links li a:hover {
+  color: #3b82f6; /* Hover color */
+}

@@ -1,0 +1,91 @@
+.info-section {
+  width: 100%;
+  padding: 80px 0; /* Padding thodi barha di hai top/bottom se */
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+.info-container {
+  display: flex;
+  width: 100%; /* Pura width use karne ke liye */
+  max-width: 1400px; /* Thoda wide rakha hai */
+  align-items: center;
+  position: relative;
+}
+
+.info-image {
+  flex: 1.2; /* Image ko thoda zyada space diya */
+  display: flex;
+  justify-content: flex-end; /* Image ko right ki taraf push karne ke liye */
+}
+
+.info-image img {
+  width: 90%; /* Image thodi choti taake text box adjust ho sake */
+  height: auto;
+  object-fit: cover;
+}
+
+.info-content {
+  flex: 1;
+  background-color: #f3f4f6; /* Light grey background jesa image mein hai */
+  padding: 100px 60px; /* Text ke charon taraf barabar jagah */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* Agar aapko image ke thoda upar overlap chahiye to margin-left: -80px; add karein */
+}
+
+.content-box {
+  max-width: 500px; /* Text ko bohot phailne se rokne ke liye */
+}
+
+.content-box h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.content-box p {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.get-touch-btn {
+  background-color: #4f46e5;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+}
+
+/* Mobile ke liye adjustment */
+@media (max-width: 900px) {
+  .info-container {
+    flex-direction: column;
+  }
+  .info-image, .info-content {
+    flex: none;
+    width: 100%;
+  }
+  .info-image {
+    justify-content: center;
+  }
+  .info-content {
+    padding: 40px 20px;
+    text-align: center;
+  }
+  .content-box {
+    margin: 0 auto;
+  }
+  .get-touch-btn {
+    margin: 0 auto;
+  }
+}
